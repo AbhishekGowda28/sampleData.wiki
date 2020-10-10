@@ -1,2 +1,21 @@
 # sampleData 
 
+
+## How to access Data from the repo
+
+ Data of the repo can be accessed ```https://my-json-server.typicode.com/abhishekgowda28/sampledata/<property_name>```
+
+Sample Data includes property like
+
+ - people
+
+      ```{
+    "name": "string",
+    "street": "string",
+    "city": "string",
+    "state": "string",
+    "country": "string",
+    "telephone": "number",
+    "birthDay": "string-format=dd/mm/yyyy"
+  }```
+
